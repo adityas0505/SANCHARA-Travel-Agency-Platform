@@ -1,0 +1,71 @@
+.destiny{
+    margin:4rem 6rem;
+    align-items: center;
+
+}
+
+.destiny h2{
+    font-size: 3rem;
+    text-align: center;
+}
+
+.destiny p{
+    font-size: 2rem;
+    text-align: center;
+}
+
+.first-des{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 4.5rem;
+}
+
+.first-des-reverse{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 4.5rem;
+}
+
+
+.desc-text{
+    width: 45%;
+    
+}
+
+.desc-text h2{
+    text-align: start;
+    font-size: 2.5rem;
+    padding-bottom: 1rem;
+}
+
+.desc-text p{
+    text-align: start;
+    font-size: 1.5rem;
+    padding-bottom: 1rem;
+}
+
+
+.Destinyimg{
+    position: relative;
+    width: 50%;
+    display:flex;
+    justify-content: space-between;
+    z-index: -99;
+}
+
+.Destinyimg img{
+    width: 48%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: -1px 1px 62px -18px rgb(0, 0, 0,0.19);
+}
+
+.Destinyimg img:nth-child(2){
+    position: absolute;
+    bottom:-10%;
+    right: 0;
+}

@@ -1,0 +1,164 @@
+/* Container & Grid */
+.dashboard-container {
+  padding: 2rem 1rem;
+  max-width: 900px;
+  margin: 20px auto;
+  font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+}
+
+.bookings-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+/* Modern Glassmorphism Ticket */
+.booking-ticket {
+  width: 100%;
+  max-width: 600px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  position: relative;
+  transition: all 0.3s ease;
+  display: flex;
+  min-height: 180px;
+}
+
+.booking-ticket:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Ticket Left (Details) */
+.ticket-left {
+  width: 60%;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  border-right: 2px dashed rgba(0, 112, 243, 0.3);
+}
+
+.ticket-header {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #0070f3;
+  margin-bottom: 0.75rem;
+}
+
+.ticket-image {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.ticket-image img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.ticket-body p {
+  margin: 0.4rem 0;
+  color: #333;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.ticket-body strong {
+  font-weight: 600;
+}
+
+/* Ticket Right (Action & Status) */
+.ticket-right {
+  width: 40%;
+  background: linear-gradient(135deg, #0070f3 0%, #0061cb 100%);
+  color: white;
+  border-top-right-radius: 16px;
+  border-bottom-right-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+
+.ticket-footer {
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.edit-button {
+  background: rgba(255, 255, 255, 0.9);
+  color: #0070f3;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 24px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.edit-button:hover {
+  background: white;
+  transform: scale(1.05);
+}
+
+/* Dashed Border Circles */
+.booking-ticket::before,
+.booking-ticket::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 36px;
+  height: 72px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  box-shadow: inset 0 0 0 2px #0070f3;
+}
+
+.booking-ticket::before {
+  left: -18px;
+}
+
+.booking-ticket::after {
+  right: -18px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .booking-ticket {
+    flex-direction: column;
+    max-width: 100%;
+  }
+  .ticket-left, .ticket-right {
+    width: 100%;
+    border-right: none;
+    border-top: 2px dashed rgba(0, 112, 243, 0.3);
+    border-radius: 0;
+  }
+  .ticket-right {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    margin-top: 0;
+    padding-top: 1.5rem;
+  }
+  .booking-ticket::before,
+  .booking-ticket::after {
+    display: none;
+  }
+}

@@ -1,0 +1,109 @@
+.package-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+  margin: 20px;
+  max-width: 340px;
+  background: #fff;
+  text-align: center;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.package-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.package-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 10px 0;
+  color: #222;
+}
+
+.package-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.package-info {
+  text-align: left;
+  font-size: 0.95rem;
+  color: #555;
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+.package-price {
+  color: #4d8bee;
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.book-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #2e77ec;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: #276ceb;
+}
+
+/* Responsive Design */
+
+@media (max-width: 400px) {
+  .package-card {
+    padding: 16px;
+    margin: 12px;
+    max-width: 100%;
+    border-radius: 14px;
+  }
+
+  .package-img {
+    height: 180px;
+    border-radius: 10px;
+  }
+
+  .package-title {
+    font-size: 1.4rem;
+  }
+
+  .package-info {
+    font-size: 0.9rem;
+  }
+
+  .book-btn {
+    font-size: 0.95rem;
+    padding: 8px 16px;
+  }
+}
+
+/* Additional Responsive Breakpoints */
+
+@media (max-width: 768px) {
+  .package-container {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .package-container {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
